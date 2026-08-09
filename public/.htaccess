@@ -1,7 +1,9 @@
 <IfModule mod_rewrite.c>
-    <IfModule mod_negotiation.c>
-        Options -MultiViews -Indexes
-    </IfModule>
+    <IfModule mod_headers.c>
+    Header always set Access-Control-Allow-Origin "https://green-guard-express.vercel.app"
+    Header always set Access-Control-Allow-Methods "GET, POST, PUT, PATCH, DELETE, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Origin, X-Requested-With, Content-Type, Accept, Authorization"
+   </IfModule>
 
     RewriteEngine On
 
